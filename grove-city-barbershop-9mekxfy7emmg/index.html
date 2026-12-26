@@ -1,0 +1,760 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Barbershop in Grove City, OH | Grove City Barbershop</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="googlebot" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Grove City Barbershop is a barbershop in Grove City, OH. Experienced barbers only. Precision haircuts, hot towel razor shaves and quality products, right here in Grove City. Book online or call (614) 594-2504.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Grove City Barbershop: website preview">
+<meta property="og:description" content="Grove City Barbershop is a barbershop in Grove City, OH. Experienced barbers only. Precision haircuts, hot towel razor shaves and quality products, right here in Grove City. Book online or call (614) 594-2504.">
+<meta property="og:image" content="https://emaildodanielmelo-maker.github.io/prevs/grove-city-barbershop-9mekxfy7emmg/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 34'%3E%3Crect width='14' height='34' rx='7' fill='%23f2ece2'/%3E%3Cpath d='M0 4l14 8v6L0 10zM0 18l14 8v6L0 24z' fill='%23c8102e'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/inter-tight.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/dm-serif-display.woff2" as="font" type="font/woff2" crossorigin>
+<!-- Movimento: GSAP + ScrollTrigger (licença gratuita) e Lenis (MIT), em vendor/, carregados no fim da página. Sem eles, a página funciona igual, só sem animação. -->
+<style>
+@font-face{font-family:"DM Serif Display";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/dm-serif-display.woff2) format("woff2")}
+@font-face{font-family:"DM Serif Display";font-style:italic;font-weight:400;font-display:swap;src:url(fonts/dm-serif-display-italic.woff2) format("woff2")}
+@font-face{font-family:"Inter Tight";font-style:normal;font-weight:400 700;font-display:swap;src:url(fonts/inter-tight.woff2) format("woff2")}
+@font-face{font-family:"Lobster";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/lobster.woff2) format("woff2")}
+:root{color-scheme:light dark;--g:#10291f;--g2:#173a2c;--bone:#f2ece2;--bone2:#e6dccb;--ink:#14110e;--red:#c8102e;--brass:#b8925a;
+--bg:light-dark(#f2ece2,#0c1813);--card:light-dark(#fffdf9,#13251d);--tx:light-dark(#14110e,#efe8dc);--soft:light-dark(#5e5a52,#a9b3ab);--line:light-dark(#ddd2bf,#24392f)}
+@supports not (color:light-dark(#000,#fff)){:root{--bg:#0c1813;--card:#13251d;--tx:#efe8dc;--soft:#a9b3ab;--line:#24392f}@media (prefers-color-scheme:light){:root{--bg:#f2ece2;--card:#fffdf9;--tx:#14110e;--soft:#5e5a52;--line:#ddd2bf}}.bk-demo,.bk-warn{background:var(--brass);color:#14110e}.bk-demo b{background:#14110e;color:#f2ece2}}
+:root{--g:#161414;--g2:#262323;--red:#c8202a;--brass:#efe2cb;--red-ink:light-dark(#c8202a,#e55a62);--brass-ink:light-dark(#ac8135,#efe2cb);--bg:light-dark(#f2ece2,#111010);--card:light-dark(#fffdf9,#1d1b1b);--line:light-dark(#ddd2bf,#332e2e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{--ease:cubic-bezier(.16,1,.3,1)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:84px}
+html.lenis,html.lenis body{height:auto}
+.lenis [data-lenis-prevent]{overscroll-behavior:contain}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--tx);font:17px/1.6 "Inter Tight",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.04;margin:0;letter-spacing:-.01em}
+a{color:inherit}
+.w{max-width:1240px;margin:0 auto;padding:0 22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 26px;border-radius:999px;font-weight:600;text-decoration:none;font-size:16px;border:2px solid transparent;transition:transform .25s var(--ease),background .2s;-webkit-tap-highlight-color:transparent}
+.btn:hover{transform:translateY(-2px)}.btn:active{transform:scale(.96)}
+.red{background:var(--red);color:#fff}.red:hover{background:color-mix(in srgb,var(--red) 85%,#000)}
+.ghost{border-color:currentColor}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--brass);outline-offset:3px}
+/* tesoura do botão de agendar: as lâminas fecham ao passar o mouse, ao tocar e uma vez quando a barra aparece */
+.snip{width:20px;height:20px;flex:none;overflow:visible}
+.snip .b1,.snip .b2{transform-origin:9px 10px;transition:transform .3s var(--ease)}
+.btn:hover .snip .b1,.btn:active .snip .b1,.snip.go .b1{transform:rotate(-16deg)}
+.btn:hover .snip .b2,.btn:active .snip .b2,.snip.go .b2{transform:rotate(16deg)}
+/* faixa de prévia */
+.pv{background:var(--brass);color:#14110e;font-size:14px;line-height:1.35}
+.pv .w{display:flex;align-items:center;gap:12px;min-height:44px;padding-block:6px}
+.pv p{margin:0;flex:1}.pv b{font-weight:700}
+.pv button{flex:none;width:44px;height:44px;margin-right:-12px;border:0;background:none;color:inherit;font-size:24px;line-height:1;cursor:pointer;border-radius:50%}
+.og .pv,.og .mbar,.og .status{display:none!important}
+/* topo */
+header{position:sticky;top:0;z-index:20;background:var(--g);color:var(--bone);border-bottom:1px solid rgba(242,236,226,.12)}
+header .w{display:flex;align-items:center;gap:22px;min-height:72px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:"DM Serif Display",serif;font-size:24px;white-space:nowrap}
+.logo svg{flex:none}.script .logo span,.script footer b{font-family:"Lobster",cursive;font-size:28px;letter-spacing:0}.script footer b{font-size:32px}
+.logo img{height:40px;width:auto;max-width:160px;object-fit:contain;flex:none}
+header nav{display:flex;gap:22px;margin-left:auto;font-size:15px}
+header nav a{text-decoration:none;opacity:.85}header nav a:hover{opacity:1}
+header .tel{text-decoration:none;font-weight:600;white-space:nowrap}
+header .btn{min-height:42px;padding:0 18px;font-size:15px}
+/* abertura: letreiro gigante sobre a foto, em camadas */
+.hero{background:var(--g);color:var(--bone);position:relative;overflow:clip}
+.hero .w{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;padding-block:36px 84px}
+.status{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;padding:7px 14px;border-radius:999px;background:rgba(242,236,226,.1)}
+.hero .status{grid-column:1/-1;grid-row:1;justify-self:start}
+.dot{width:9px;height:9px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 4px rgba(74,222,128,.2)}
+.dot.off{background:#f87171;box-shadow:0 0 0 4px rgba(248,113,113,.2)}
+.hero h1{grid-column:1/-1;grid-row:2;position:relative;z-index:2;font-size:clamp(60px,12.4vw,190px);line-height:.86;letter-spacing:-.03em;margin:26px 0 0}
+.hero h1 .ln{display:block;overflow:clip;padding:0 .04em .07em}
+.hero h1 .ln>span{display:inline-block;animation:lineUp 1.1s var(--ease) both}
+.hero h1 .ln+.ln{text-align:right}.hero h1 .ln+.ln>span{animation-delay:.09s}
+.hero h1 em{color:var(--red-ink,var(--red));font-style:italic}
+@keyframes lineUp{from{transform:translateY(38%)}}
+.stage{grid-column:6/-1;grid-row:3;margin-top:calc(clamp(60px,12.4vw,190px) * -.62);position:relative;z-index:1}
+.frame{position:relative;aspect-ratio:6/5;border-radius:14px;overflow:hidden;background:var(--g2)}
+.frame img{position:absolute;inset:-9% 0;width:100%;height:118%;object-fit:cover;object-position:50% 58%;display:block;will-change:transform}
+.frame::after{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,var(--g) 0%,color-mix(in srgb,var(--g) 70%,transparent) 22%,transparent 48%);pointer-events:none}
+.frame svg{width:100%;height:100%;display:block}
+.pole{position:absolute;left:-18px;top:16%;bottom:8%;width:10px;border-radius:6px;background:repeating-linear-gradient(160deg,var(--red) 0 12px,var(--bone) 12px 24px,#1f4fd1 24px 36px,var(--bone) 36px 48px);background-size:100% 96px;animation:spin 3s linear infinite}
+@keyframes spin{to{background-position:0 96px}}
+.badge{position:absolute;right:18px;bottom:18px;background:var(--bone);color:var(--ink);border-radius:14px;padding:12px 16px;box-shadow:0 18px 40px rgba(0,0,0,.35);font-size:14px;line-height:1.3}
+.badge b{display:block;font-family:"DM Serif Display",serif;font-weight:400;font-size:28px}
+.copy{grid-column:1/6;grid-row:3;margin-top:calc(clamp(60px,12.4vw,190px) * -.62);padding-top:calc(clamp(60px,12.4vw,190px) * .14);align-self:start}
+.copy p.lead{font-size:19px;color:rgba(242,236,226,.82);margin:0 0 28px;max-width:24em}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.hero .ghost{color:var(--bone)}
+.proof{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:32px;padding-top:24px;border-top:1px solid rgba(242,236,226,.14);font-size:15px;color:rgba(242,236,226,.8)}
+.proof b{color:var(--bone);font-size:22px;font-family:"DM Serif Display",serif;font-weight:400;margin-right:6px}
+.stars{color:#f5c542;letter-spacing:1px}
+/* endereço na abertura */
+.addr{display:inline-block;margin-top:18px;font-size:15px;color:rgba(242,236,226,.8);text-decoration:none;border-bottom:1px solid rgba(242,236,226,.3);padding-bottom:2px}
+.addr:hover{color:var(--bone);border-color:var(--bone)}
+/* seções */
+section{padding:96px 0}
+section h2{font-size:clamp(38px,5.4vw,64px);margin-bottom:14px}
+.intro{color:var(--soft);max-width:36em;margin:0 0 40px}
+.head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}
+/* serviços: lista que reage ao mouse ou ao toque, com foto ao lado */
+.svc{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:56px;align-items:start}
+.cat{font-size:30px;margin:38px 0 6px;color:var(--brass-ink)}
+.tabs{display:flex;gap:8px;margin:0 0 18px;overflow-x:auto;scrollbar-width:none}
+.tabs:empty{display:none}
+.tabs button{flex:none;min-height:44px;padding:0 20px;border-radius:999px;border:1px solid var(--line);background:none;color:var(--tx);font:600 15px "Inter Tight",sans-serif;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.tabs button:hover{border-color:var(--tx)}
+.tabs button[aria-selected=true]{background:var(--tx);color:var(--bg);border-color:var(--tx)}
+.tabs:not(:empty)+#menu .cat{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.cat:first-child{margin-top:0}
+.row{position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 20px;padding:18px 14px;margin:0 -14px;border-bottom:1px solid var(--line);text-decoration:none;isolation:isolate}
+.row::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--red);border-radius:10px;transform:scaleX(0);transform-origin:left;transition:transform .45s var(--ease)}
+.row h4{margin:0;font-weight:600;font-size:18px;display:flex;align-items:center;gap:10px;flex-wrap:wrap;transition:transform .45s var(--ease)}
+.pop{font-size:12px;font-weight:600;background:var(--red);color:#fff;padding:2px 9px;border-radius:999px}
+.row .pr{font-family:"DM Serif Display",serif;font-size:28px;line-height:1;display:flex;align-items:center;gap:10px}
+.row .pr i{font-style:normal;font-family:"Inter Tight",sans-serif;font-size:18px;opacity:0;transform:translateX(-8px);transition:opacity .3s,transform .45s var(--ease)}
+.row p{margin:0;color:var(--soft);font-size:15px;transition:color .3s}
+.row .min{font-size:14px;color:var(--soft);text-align:right;transition:color .3s}
+.row.on,.row:focus-visible{color:#fff;border-bottom-color:transparent}
+.row.on::before,.row:focus-visible::before{transform:scaleX(1)}
+.row.on h4,.row:focus-visible h4{transform:translateX(8px)}
+.row.on .pr i,.row:focus-visible .pr i{opacity:1;transform:none}
+.row.on p,.row.on .min,.row:focus-visible p,.row:focus-visible .min{color:rgba(255,255,255,.85)}.row.on .pop,.row:focus-visible .pop{background:#fff;color:var(--red)}
+.svc-pic{position:sticky;top:104px}
+.row .th{display:none}
+.extag,.row .th em{position:absolute;left:10px;top:10px;z-index:2;font-style:normal;font-size:12px;font-weight:700;letter-spacing:.02em;padding:4px 9px;border-radius:999px;background:rgba(20,17,14,.78);color:#f2ece2}
+.extag[hidden]{display:none}
+.pic{position:relative;aspect-ratio:4/5;border-radius:16px;overflow:hidden;background:var(--g)}
+.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%;opacity:0;transform:scale(1.06);transition:opacity .5s,transform .9s var(--ease)}
+.pic img.on{opacity:1;transform:none}
+.svc-pic .cap{margin:12px 0 0;font-size:14px;color:var(--soft)}
+/* barbeiros */
+.team{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:18px}
+.bar{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.bar .ph{aspect-ratio:1;background:var(--g);display:grid;place-items:center;color:var(--brass);font-family:"DM Serif Display",serif;font-size:64px;overflow:hidden}
+.bar .ph img{width:100%;height:100%;aspect-ratio:1;object-fit:cover;object-position:50% 25%;display:block;transition:transform .8s var(--ease)}
+.bar:hover .ph img{transform:scale(1.05)}
+.bar div.t{padding:18px 20px 22px}
+.bar h3{font-size:26px}.bar p{margin:4px 0 14px;color:var(--soft);font-size:15px}
+.bar a{font-weight:600;font-size:15px;color:var(--red-ink);text-decoration:none}
+/* galeria */
+.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:220px;gap:12px}
+.gal figure{margin:0;border-radius:14px;overflow:hidden;position:relative;background:var(--g)}
+.gal figure:nth-child(1){grid-column:span 2;grid-row:span 2}
+.gal figure:nth-child(4){grid-row:span 2}
+.gal.n4 figure:nth-child(4){grid-row:auto;grid-column:span 2}.gal.n3 figure:nth-child(1){grid-column:span 2}
+.gal.n5{grid-template-columns:repeat(5,minmax(0,1fr));grid-auto-rows:auto}
+.gal.n5 figure{grid-row:auto!important;grid-column:auto!important;aspect-ratio:3/4}
+.gal img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .8s var(--ease)}
+.gal figure:hover img{transform:scale(1.05)}
+.gal figcaption{position:absolute;left:12px;bottom:12px;background:color-mix(in srgb,var(--g) 85%,transparent);color:var(--bone);font-size:13px;font-weight:600;padding:5px 11px;border-radius:999px}
+.empty{width:100%;height:100%;display:grid;place-items:center;text-align:center;padding:20px;color:rgba(242,236,226,.85);font-size:15px;background:repeating-linear-gradient(135deg,var(--g) 0 18px,var(--g2) 18px 36px)}
+.rev-head{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px 32px;align-items:center;margin-bottom:36px}
+.rev-head .intro{margin:6px 0 0}
+.big{font-family:"DM Serif Display",serif;font-size:clamp(84px,10vw,128px);line-height:.85}
+.rev .intro{color:var(--soft)}
+.quotes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.q{margin:0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 24px;display:flex;flex-direction:column;justify-content:space-between;gap:16px}
+.q blockquote{margin:0;font-size:18px;line-height:1.5}.q figcaption{font-size:14px;color:var(--soft);line-height:1.5}.q figcaption b{color:var(--tx)}
+.q p{margin:0 0 10px;font-size:18px}.q span{font-size:14px;color:var(--soft)}
+.rev .ghost{color:var(--tx)}
+/* visita */
+.visit{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:22px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px}
+.box h3{font-size:30px;margin-bottom:14px}
+.hrs div{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid var(--line)}
+.hrs .today{font-weight:700;color:var(--red-ink)}
+.box p{margin:0 0 12px}.box .soft{color:var(--soft);font-size:15px}
+/* perguntas */
+details{border-bottom:1px solid var(--line);padding:20px 0}
+summary{cursor:pointer;font-weight:600;font-size:19px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::after{content:"+";font-size:26px;line-height:1;color:var(--red-ink);transition:transform .3s var(--ease)}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin:12px 0 0;color:var(--soft);max-width:48em}
+.faqw{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:48px}
+/* fechamento */
+.final{background:var(--red);color:#fff;padding:120px 0}
+.final .w{display:grid;gap:26px}
+.final h2{font-size:clamp(54px,10vw,150px);line-height:.9;letter-spacing:-.03em}
+.final p{font-size:19px;opacity:.92;margin:0}
+.final .ctas{justify-self:start}.final .ghost{color:#fff}
+.final .btn:not(.ghost){background:#fff;color:var(--red);min-height:58px;padding:0 32px;font-size:17px}
+footer{background:var(--g);color:rgba(242,236,226,.75);padding:44px 0 110px;font-size:15px}
+footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px}
+footer b{color:var(--bone);font-family:"DM Serif Display",serif;font-weight:400;font-size:24px;display:block}
+/* barra fixa no celular */
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:none;grid-template-columns:1fr 1fr 1.5fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--g);border-top:1px solid rgba(242,236,226,.15)}
+.mbar a{min-height:50px;display:flex;align-items:center;justify-content:center;gap:8px;border-radius:12px;text-decoration:none;font-weight:600;font-size:15px;color:var(--bone);border:1px solid rgba(242,236,226,.25);transition:transform .2s var(--ease);-webkit-tap-highlight-color:transparent}
+.mbar a:active{transform:scale(.95)}
+.mbar a.red{border:0;padding:0}
+/* agendador de demonstração: abre por cima da página (dialog nativo), nada sai do navegador */
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+html.bk-open{overflow:hidden}
+.bk{padding:0;border:0;margin:auto;background:var(--bg);color:var(--tx);width:min(720px,calc(100% - 48px));max-width:none;height:min(880px,calc(100dvh - 48px));max-height:none;border-radius:20px;box-shadow:0 30px 80px rgba(0,0,0,.45);overflow:hidden;font:16px/1.5 "Inter Tight",system-ui,sans-serif}
+.bk[open]{display:flex;flex-direction:column;animation:bkIn .35s var(--ease)}
+.bk::backdrop{background:rgba(10,9,8,.66)}
+@keyframes bkIn{from{opacity:0;transform:translateY(18px) scale(.985)}}
+.bk-top{flex:none;display:flex;align-items:center;gap:6px;padding:8px 10px;border-bottom:1px solid var(--line)}
+.bk-ib{flex:none;width:44px;height:44px;border-radius:50%;border:0;background:none;color:inherit;display:grid;place-items:center;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.bk-ib:hover{background:color-mix(in srgb,var(--tx) 9%,transparent)}
+.bk-ib.off{visibility:hidden}
+.bk-ib svg{width:22px;height:22px}
+.bk-tt{flex:1;text-align:center;line-height:1.3}
+.bk-tt b{display:block;font-size:15px;font-weight:600}.bk-tt span{font-size:13px;color:var(--soft)}
+.bk-prog{flex:none;height:3px;background:var(--line)}.bk-prog i{display:block;height:100%;width:0;background:var(--red);transition:width .45s var(--ease)}
+.bk-demo{flex:none;display:flex;gap:10px;align-items:center;background:light-dark(#14110e,var(--brass));color:light-dark(#f2ece2,#14110e);font-size:14px;line-height:1.4;padding:8px 18px}
+.bk-demo b{flex:none;font-size:11px;font-weight:700;letter-spacing:.08em;background:light-dark(var(--brass),#14110e);color:light-dark(#14110e,#f2ece2);padding:3px 8px;border-radius:999px}
+.bk-body{flex:1;overflow:auto;overscroll-behavior:contain;padding:24px 24px 32px}
+.bk-step{animation:bkStep .4s var(--ease)}
+@keyframes bkStep{from{opacity:0;transform:translateX(14px)}}
+.bk-step h2{font-size:34px;line-height:1.05;margin:0 0 6px;outline:0}
+.bk-sub{color:var(--soft);margin:0 0 20px;font-size:15px}
+.bk-cat{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--soft);margin:24px 0 10px}
+.bk-cat:first-of-type{margin-top:4px}
+.bk-opt{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:2px 16px;width:100%;min-height:64px;margin:0 0 8px;padding:13px 16px;text-align:left;border:1px solid var(--line);border-radius:14px;background:var(--card);color:inherit;font:inherit;cursor:pointer;transition:border-color .2s,transform .2s var(--ease);-webkit-tap-highlight-color:transparent}
+@media(hover:hover){.bk-opt:hover,.bk-r span:hover{border-color:var(--tx)}}.bk-opt:active{transform:scale(.985)}
+.bk-opt.sel{border-color:var(--red);box-shadow:inset 0 0 0 1px var(--red)}
+.bk-opt b{font-weight:600;font-size:16px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.bk-opt small{color:var(--soft);font-size:14px}
+.bk-opt .p{grid-column:2;grid-row:1/3;font-family:"DM Serif Display",serif;font-size:24px;line-height:1}
+.bk-bars{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.bk-bars .bk-opt{grid-template-columns:56px minmax(0,1fr);margin:0;column-gap:12px}
+.bk-av{grid-row:1/3;width:56px;height:56px;border-radius:50%;overflow:hidden;background:var(--g);color:var(--brass);display:grid;place-items:center;font:24px "DM Serif Display",serif}
+.bk-av img{width:100%;height:100%;object-fit:cover;object-position:50% 25%;display:block}
+.bk-av svg{width:26px;height:26px}
+.bk-tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.04em;padding:3px 10px;border-radius:999px;background:color-mix(in srgb,var(--brass) 40%,transparent);color:var(--tx);margin-bottom:14px}
+.bk-next{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:60px;margin:0 0 22px;padding:12px 16px;border:0;border-radius:14px;background:var(--g);color:var(--bone);font:inherit;text-align:left;cursor:pointer}
+.bk-next span{font-size:13px;opacity:.8;display:block}.bk-next b{font-weight:600;font-size:16px}
+.bk-next i{font-style:normal;font-weight:600;font-size:14px;white-space:nowrap;background:var(--red);color:#fff;padding:8px 14px;border-radius:999px}
+.bk-days{display:flex;gap:8px;overflow-x:auto;margin:0 -24px 22px;padding:4px 24px 8px;scrollbar-width:thin;border:0}
+.bk-days legend,.bk-slots legend{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.bk-r{position:relative;flex:none}
+.bk-r input{position:absolute;opacity:0;width:1px;height:1px}
+.bk-r span{display:flex;flex-direction:column;align-items:center;justify-content:center;border:1px solid var(--line);border-radius:14px;background:var(--card);cursor:pointer;transition:border-color .2s,background .2s;-webkit-tap-highlight-color:transparent}
+.bk-days .bk-r span{width:66px;min-height:80px;line-height:1.2;font-size:13px}
+.bk-days .bk-r span b{font:26px/1.1 "DM Serif Display",serif}
+.bk-days .bk-r span small{font-size:11px;color:var(--soft)}
+.bk-r input:checked+span{background:var(--tx);color:var(--bg);border-color:var(--tx)}.bk-r input:checked+span small{color:inherit;opacity:.8}
+.bk-r input:disabled+span{opacity:.42;cursor:not-allowed;background:none;border-style:dashed}
+.bk-r input:focus-visible+span{outline:3px solid var(--brass-ink,var(--brass));outline-offset:2px}
+.bk-slots{border:0;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(102px,1fr));gap:8px}
+.bk-slots .bk-r span{min-height:48px;font-weight:600;font-size:15px}
+.bk-none{color:var(--soft);padding:12px 0}
+.bk-f label{display:block;font-weight:600;font-size:15px;margin:0 0 6px}
+.bk-f label small{font-weight:400;color:var(--soft)}
+.bk-f input,.bk-f textarea{display:block;width:100%;min-height:52px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--tx);font:16px/1.4 "Inter Tight",system-ui,sans-serif}
+.bk-f textarea{min-height:96px;resize:vertical}
+.bk-f input:focus-visible,.bk-f textarea:focus-visible{outline:3px solid var(--brass-ink,var(--brass));outline-offset:1px;border-color:transparent}
+.bk-f .hint{font-size:13px;color:var(--soft);margin:6px 0 20px}
+.bk-note{font-size:14px;color:var(--soft);border-left:3px solid var(--brass);padding:4px 0 4px 12px;margin:0 0 22px}
+.bk-rev{margin:0 0 18px;border:1px solid var(--line);border-radius:16px;background:var(--card);overflow:hidden}
+.bk-rev div{position:relative;padding:12px 16px;border-bottom:1px solid var(--line)}.bk-rev div.ed{padding-right:80px}
+.bk-rev div:last-child{border-bottom:0}
+.bk-rev dt{font-size:13px;color:var(--soft)}.bk-rev dd{margin:0;font-weight:600}
+.bk-rev button{position:absolute;right:8px;top:50%;transform:translateY(-50%);min-height:44px;min-width:56px;padding:0 12px;border:0;background:none;color:var(--red-ink,var(--red));font:600 15px "Inter Tight",sans-serif;cursor:pointer;border-radius:10px;text-decoration:underline;text-underline-offset:3px}
+.bk-rev .tot dd{font:28px/1.1 "DM Serif Display",serif}.bk-rev .tot small{display:block;font:600 13px "Inter Tight",sans-serif;color:var(--soft)}
+.bk-ok{width:64px;height:64px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;margin:0 0 18px}
+.bk-ok svg{width:30px;height:30px}
+.bk-warn{background:light-dark(#14110e,var(--brass));color:light-dark(#f2ece2,#14110e);border-radius:14px;padding:14px 16px;margin:0 0 20px;font-size:15px}
+.bk-warn b{display:block;font-size:16px}
+.bk-acts{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 24px}
+.bk-acts .btn{min-height:48px;padding:0 20px;font-size:15px}.bk-acts .ghost{color:var(--tx)}
+.bk-sms{max-width:340px;margin:8px 0 22px}
+.bk-sms p{margin:0;background:var(--card);border:1px solid var(--line);border-radius:18px 18px 18px 4px;padding:12px 14px;font-size:15px}
+.bk-sms small{display:block;font-size:12px;color:var(--soft);margin-top:6px}
+.bk-real{font-size:14px;color:var(--soft)}.bk-real a{color:var(--red-ink,var(--red));font-weight:600}
+.bk-foot{flex:none;display:flex;align-items:center;gap:12px;padding:12px 16px calc(12px + env(safe-area-inset-bottom));border-top:1px solid var(--line);background:var(--card)}
+.bk-sum{flex:1;font-size:14px;line-height:1.35;color:var(--soft)}
+.bk-sum b{display:block;color:var(--tx);font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bk-sum span{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bk-foot .btn{flex:none;min-height:50px;padding:0 24px;border:0;cursor:pointer;font-family:inherit}
+.bk-foot .btn:disabled{opacity:.45;cursor:not-allowed;transform:none}
+.alt-book{font-size:14px;color:var(--soft);margin:14px 0 0}.alt-book a{color:inherit}
+@media(max-width:640px){
+ .bk{width:100%;height:100dvh;max-height:100dvh;margin:0;border-radius:0}
+ .bk[open]{animation-name:bkUp}
+ @keyframes bkUp{from{transform:translateY(48px);opacity:0}}
+ .bk-body{padding:20px 18px 28px}.bk-days{margin-inline:-18px;padding-inline:18px}
+ .bk-step h2{font-size:30px}
+ .bk-bars{grid-template-columns:1fr}
+}
+@media(max-width:960px){
+ header nav{display:none}
+ .hero h1{font-size:clamp(54px,15vw,140px)}
+ .stage{grid-column:1/-1;margin-top:calc(clamp(54px,15vw,140px) * -.5)}
+ .copy{grid-column:1/-1;grid-row:4;margin-top:0;padding-top:30px}
+ .pole{left:auto;right:-6px;top:auto;bottom:-14px;width:40%;height:8px;background:repeating-linear-gradient(70deg,var(--red) 0 12px,var(--bone) 12px 24px,#1f4fd1 24px 36px,var(--bone) 36px 48px);background-size:96px 100%;animation-name:spinx}
+ @keyframes spinx{to{background-position:96px 0}}
+ .svc{grid-template-columns:1fr}.svc-pic{display:none}
+ .rev-head{grid-template-columns:auto minmax(0,1fr)}.rev-head .ctas{grid-column:1/-1}
+ .quotes{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-22px;padding-inline:22px;scrollbar-width:none}.q{flex:0 0 82%;scroll-snap-align:start}
+ .row.hasph{grid-template-columns:64px minmax(0,1fr) auto;column-gap:14px}
+ .row .th{display:block;position:relative;grid-row:1/3;width:64px;height:80px;border-radius:10px;overflow:hidden;background:var(--g)}
+ .row .th img{width:100%;height:100%;object-fit:cover;display:block}
+ .row .th em{left:4px;top:auto;bottom:4px;font-size:10px;padding:2px 6px}
+ .faqw{grid-template-columns:1fr}
+ .team{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.bar div.t{padding:14px 14px 18px}.bar h3{font-size:21px}
+ .gal{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:170px}.gal figure:nth-child(4){grid-row:span 1}
+ .gal.n5{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-22px;padding-inline:22px;scrollbar-width:none}.gal.n5 figure{flex:0 0 62%;scroll-snap-align:start}
+}
+@media(max-width:640px){
+ header .tel,header .btn{display:none}.mbar{display:grid}
+ section{padding:68px 0}.final{padding:84px 0}
+ .hero .w{padding-block:26px 56px}
+ .row{padding:16px 12px;margin:0 -12px}.row .pr{font-size:23px}
+ .badge{right:12px;bottom:12px;padding:10px 13px}.badge b{font-size:24px}
+}
+</style>
+</head>
+<body>
+<aside class="pv" id="pv" aria-label="Preview notice"><div class="w"><p id="pvText"></p><button type="button" id="pvClose" aria-label="Close preview notice">×</button></div></aside>
+<header><div class="w">
+ <a class="logo" href="#top" id="logo"><svg width="14" height="34" viewBox="0 0 14 34" aria-hidden="true"><rect width="14" height="34" rx="7" fill="#f2ece2"/><path d="M0 4l14 8v6L0 10zM0 18l14 8v6L0 24z" fill="#c8102e"/></svg><span data-f="name"></span></a>
+ <nav><a href="#services">Services</a><a href="#work">Our work</a><a href="#reviews">Reviews</a><a href="#barbers">Barbers</a><a href="#visit">Visit</a></nav>
+ <a class="tel" data-tel></a>
+ <a class="btn red" data-book data-snip>Book now</a>
+</div></header>
+
+<main id="top">
+<section class="hero" style="padding:0"><div class="w">
+ <span class="status"><span class="dot" id="dot"></span><span id="status">Checking hours…</span></span>
+ <h1 id="headline"></h1>
+ <div class="stage" id="stage"><div class="frame" id="heroFrame"></div><div class="badge" id="badge"></div><div class="pole" aria-hidden="true"></div></div>
+ <div class="copy">
+  <p class="lead" data-f="tagline"></p>
+  <div class="ctas"><a class="btn red" data-book data-snip>Book your chair</a><a class="btn ghost" data-tel>Call</a></div>
+  <div class="proof" id="proof"></div>
+  <a class="addr" id="heroAddr"></a>
+ </div>
+</div></section>
+
+<!-- Ordem pensada para quem decide pelo celular: o que tem e quanto custa, como fica, o que dizem, com quem, quando e onde. -->
+<section id="services"><div class="w">
+ <div class="head"><h2>Services &amp; prices</h2><a class="btn red" data-book data-snip>Book online</a></div>
+ <p class="intro" data-f="servicesNote"></p>
+ <div class="svc">
+  <div><div class="tabs" id="tabs" role="tablist" aria-label="Service categories" data-lenis-prevent-horizontal></div><div id="menu"></div></div>
+  <aside class="svc-pic" id="svcPic" aria-hidden="true"><div class="pic" id="pic"><span class="extag" id="picTag" hidden>Example photo</span></div><p class="cap" id="picCap"></p></aside>
+ </div>
+</div></section>
+
+<section id="work" class="results"><div class="w">
+ <div class="head"><div><h2>Fresh from the chair</h2><p class="intro">Real cuts by our barbers.</p></div><a class="btn ghost" id="igBtn">More on Instagram</a></div>
+ <div class="gal" id="gal" data-lenis-prevent-horizontal></div>
+</div></section>
+
+<section class="rev" id="reviews"><div class="w">
+ <div class="rev-head">
+  <div class="big" id="rNum"></div>
+  <div><div class="stars" style="font-size:24px" aria-hidden="true"></div><p class="intro" id="rText"></p></div>
+  <div class="ctas"><a class="btn red" data-reviews>Read all reviews</a><a class="btn ghost" data-writereview>Leave a review</a></div>
+ </div>
+ <div class="quotes" id="quotes"></div>
+</div></section>
+
+<section id="barbers"><div class="w">
+ <h2>Meet your barbers</h2><p class="intro">Pick the barber you like and book straight into their chair.</p>
+ <div class="team" id="team"></div>
+</div></section>
+
+<section id="visit" style="padding-top:0"><div class="w">
+ <h2>Hours &amp; location</h2><p class="intro" data-f="walkins"></p>
+ <div class="visit">
+  <div class="box"><h3>Hours</h3><div class="hrs" id="hours"></div></div>
+  <div class="box"><h3>Find us</h3><p data-f="address"></p><p class="soft" data-f="parking"></p><p><a data-tel style="font-weight:600;color:var(--red-ink);text-decoration:none"></a></p><div class="ctas" style="margin-top:20px"><a class="btn red" id="dir">Get directions</a></div><p class="alt-book" id="altBook"></p></div>
+ </div>
+</div></section>
+
+<section id="faq" style="padding-top:0"><div class="w faqw">
+ <div><h2>Questions</h2></div>
+ <div id="faqs"></div>
+</div></section>
+
+<section class="final"><div class="w"><h2>Your chair<br>is waiting.</h2><p id="finalTxt"></p><div class="ctas"><a class="btn" data-book data-snip>Book now</a><a class="btn ghost" id="gift">Give a gift card</a></div></div></section>
+</main>
+<footer><div class="w"><div><b data-f="name"></b><span data-f="address"></span><br><a data-tel style="text-decoration:none"></a></div><div id="social"></div><div id="year"></div></div></footer>
+<nav class="mbar" aria-label="Quick actions"><a data-tel>Call</a><a id="dir2">Directions</a><a class="red" data-book data-snip id="mbook">Book now</a></nav>
+<!-- Agendador de demonstração: tudo acontece no navegador, em memória. Nenhum dado é enviado. -->
+<dialog class="bk" id="bk" aria-labelledby="bkTitle">
+ <div class="bk-top">
+  <button type="button" class="bk-ib" id="bkBack" aria-label="Back"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <div class="bk-tt"><b id="bkTitle"></b><span id="bkCount"></span></div>
+  <button type="button" class="bk-ib" id="bkClose" aria-label="Close booking"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+ </div>
+ <div class="bk-prog" aria-hidden="true"><i id="bkProg"></i></div>
+ <p class="bk-demo" id="bkDemo" style="margin:0"><b>DEMO</b><span>This shows how booking on this site would work. Nothing is sent and no appointment is made.</span></p>
+ <div class="bk-body" id="bkBody" data-lenis-prevent></div>
+ <div class="bk-foot"><div class="bk-sum" id="bkSum"></div><button type="button" class="btn red" id="bkGo">Continue</button></div>
+ <p class="sr" aria-live="polite" id="bkLive"></p>
+</dialog>
+
+<script>
+{
+/* Dados injetados pelo build a partir de prospects/<slug>/data.json. Nao edite aqui. */
+const SITE = {"name":"Grove City Barbershop","city":"Grove City","state":"OH","scriptName":true,"headline":"Quality over \u003cem>quantity\u003c/em>.","tagline":"Experienced barbers only. Precision haircuts, hot towel razor shaves and quality products, right here in Grove City.","since":"2013","address":"4018 Broadway, Grove City, OH 43123","phone":"(614) 594-2504","timezone":"America/New_York","rating":5,"reviewCount":1726,"ratingSource":"Booksy","ratingCheckedAt":"2026-12-26","googleReviewsUrl":"https://booksy.com/en-us/85785_grove-city-barbershop_barber-shop_31267_grove-city","writeReviewUrl":"https://booksy.com/en-us/85785_grove-city-barbershop_barber-shop_31267_grove-city","bookingUrl":"https://booksy.com/en-us/85785_grove-city-barbershop_barber-shop_31267_grove-city","walkins":"Book online to lock in your time.","parking":"Parking available.","servicesNote":"Prices and times as listed on our Booksy page. A standard haircut comes with a hot steam towel and a razor neck shave.","services":[["Haircuts","Haircut","Standard cut, no skin fade. Hot steam towel and razor neck shave included.","$35",30,true],["Haircuts","Skin / razor fade","Smooth or bald on the sides, finished with a straight razor or shaver. Hot steam towel included.","$40",45],["Haircuts","All even buzz cut","One length, clippers only. Hot steam towel and neck shave included.","$25",15],["Haircuts","Long hair cut","For hair 6 inches or longer, keeping a longer style.","$45",45],["Haircuts","Transformation cut","Three months or more since your last cut, or going from long to short.","$45",45],["Haircuts","Kids haircut","Ages 12 and under.","$30",30],["Haircuts","Senior haircut","Ages 65 and over. Hot steam towel and razor neck shave included.","$30",30],["Cut + beard","Haircut + beard trim","Beard finished with clippers only.","$55",45,true],["Cut + beard","Haircut + beard trim, razor finish","Beard lined up with a straight razor.","$60",60],["Cut + beard","Skin / razor fade + beard trim","Beard finished with clippers only.","$60",60],["Cut + beard","Skin / razor fade + beard trim, razor finish","Beard lined up with a straight razor.","$65",75],["Cut + beard","Buzz cut + beard trim","Clippers only.","$45",30],["Cut + beard","Haircut + straight razor shave","Your cut, then a face shave with several hot steam towels.","$70",60],["Beard & shave","Beard trim","For shorter beards, clippers only.","$20",15],["Beard & shave","Beard trim, razor finish","For longer, sculpted beards. Hot steam towel included.","$25",30],["Beard & shave","Straight razor shave","Face or head, with several hot steam towels.","$35",30]],"barbers":[["Lafe Adkins","Owner and barber","","",""],["Jason Byrd","Barber, 16 years behind the chair","assets/team/jason.jpg","",""],["Dan Saneholtz","Barber","assets/team/dan.jpg","",""],["Dean Stonerock","Barber","assets/team/dean.jpg","",""],["Graig Tauro","Barber","assets/team/graig.jpg","",""]],"logo":"","heroPhoto":"assets/mural.jpg","photos":[["assets/work/work2.jpg","Cut + beard"],["assets/work/work4.jpg","Fade with a hard part"],["assets/work/work3.jpg","Fade + beard"],["assets/work/work5.jpg","Beard work"],["assets/work/work1.jpg","Kids cut"]],"reviews":[["Dean is great he makes everyone feel welcome and always takes the time to make everything look great! Highly recommend him.","James","Dec 6, 2026","Haircut with Dean Stonerock"],["Great cut every time, for both my son and I.","Patrick","Nov 28, 2026","Haircut + kids haircut with Jason Byrd"],["Always a fantastic haircut. Attention to detail is there and you will leave satisfied every time.","Nate","Nov 20, 2026","Haircut with Lafe Adkins"],["Awesome experience that came with a great haircut. Highly recommended!","Chris","Dec 7, 2026","Skin / razor fade with Graig Tauro"],["First time here and Lafe hooked me up. I’ll be going back!","Mike","Dec 9, 2026","Haircut with Lafe Adkins"],["Dan is amazing.","Ayron","Nov 11, 2026","Haircut with Dan Saneholtz"]],"hours":{"mon":null,"tue":["09:00","18:00"],"wed":["09:00","18:00"],"thu":["09:00","18:00"],"fri":["09:00","18:00"],"sat":["09:00","14:00"],"sun":null},"faqs":[["How do I book?","Tap Book now and pick your service, your barber and your time right here. You can also book us on Booksy."],["When are you open?","Tuesday to Friday 9 AM to 6 PM and Saturday 9 AM to 2 PM. Closed Sunday and Monday."],["Do you cut kids' hair?","Yes. The kids haircut is for ages 12 and under, and seniors 65 and over get the senior price."],["Can I pay by card?","Yes, we take credit cards."],["Is there parking?","Yes, there is parking at the shop."]],"instagram":"https://www.instagram.com/grovecitybarbershop/","facebook":"https://www.facebook.com/grovecitybarbershop","servicePhotos":{"Haircut":"assets/examples/haircut.jpg","Skin / razor fade":"assets/work/work4.jpg","All even buzz cut":"assets/examples/buzz.jpg","Long hair cut":"assets/examples/long-hair.jpg","Transformation cut":"assets/examples/transformation.jpg","Kids haircut":"assets/work/work1.jpg","Senior haircut":"assets/examples/senior.jpg","Haircut + beard trim":"assets/work/work2.jpg","Haircut + beard trim, razor finish":"assets/examples/cut-beard-razor.jpg","Skin / razor fade + beard trim":"assets/work/work3.jpg","Skin / razor fade + beard trim, razor finish":"assets/examples/fade-beard-razor.jpg","Buzz cut + beard trim":"assets/examples/buzz-beard.jpg","Haircut + straight razor shave":"assets/examples/cut-razor-shave.jpg","Beard trim":"assets/examples/beard-trim.jpg","Beard trim, razor finish":"assets/work/work5.jpg","Straight razor shave":"assets/examples/razor-shave.jpg"},"beforeAfter":[],"giftCardsUrl":"https://booksy.com/en-us/85785_grove-city-barbershop_barber-shop_31267_grove-city"};
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const tel = "tel:" + SITE.phone.replace(/[^0-9+]/g, "");
+const dir = "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(SITE.name + " " + SITE.address);
+const pv = $("#pv");
+if (SITE.previewBanner === false) pv.remove();
+else {
+  $("#pvText").innerHTML = (SITE.previewFor ? "Hi " + esc(SITE.previewFor) + "! " : "") + "This is a <b>free preview</b> of a new website for " + esc(SITE.name) + ". It is not live yet.";
+  $("#pvClose").onclick = () => pv.remove();
+}
+$$("[data-f]").forEach(e => e.textContent = SITE[e.dataset.f] || "");
+$$("[data-tel]").forEach(e => { e.href = tel; if (!e.textContent.trim()) e.textContent = SITE.phone; });
+$$("[data-book]").forEach(e => e.href = SITE.bookingUrl);
+$$("[data-reviews]").forEach(e => e.href = SITE.googleReviewsUrl);
+$$("[data-writereview]").forEach(e => e.href = SITE.writeReviewUrl);
+$("#dir").href = $("#dir2").href = dir;
+/* tesoura: duas lâminas que fecham */
+const snip = '<svg class="snip" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><g class="b1"><circle cx="4.5" cy="5" r="2.6"/><path d="M6.6 6.4 18 14"/></g><g class="b2"><circle cx="4.5" cy="15" r="2.6"/><path d="M6.6 13.6 18 6"/></g></svg>';
+$$("[data-snip]").forEach(e => e.insertAdjacentHTML("afterbegin", snip));
+if (SITE.logo) $("#logo svg").outerHTML = '<img src="' + esc(SITE.logo) + '" alt="" height="40">';
+/* letreiro: duas linhas; a parte em itálico (<em>) vai para a segunda */
+const hl = String(SITE.headline || SITE.name).replace(/<(?!\/?em>)[^>]*>/g, "");
+let lines = hl.match(/^(.*?)\s*(<em>.*)$/);
+if (lines && lines[1].trim()) lines = [lines[1], lines[2]];
+else { const ws = hl.split(" "), h = Math.ceil(ws.length / 2); lines = ws.length > 1 ? [ws.slice(0, h).join(" "), ws.slice(h).join(" ")] : [hl]; }
+$("#headline").innerHTML = lines.map(l => '<span class="ln"><span>' + l + '</span></span>').join(" ");
+const src = SITE.ratingSource || "Google";
+if (SITE.scriptName) document.documentElement.classList.add("script");
+const hasRating = typeof SITE.rating === "number" && SITE.reviewCount > 0;
+const rStr = hasRating ? SITE.rating.toFixed(1) : "";
+const cStr = hasRating ? SITE.reviewCount.toLocaleString("en-US") : "";
+const starStr = hasRating ? "★".repeat(Math.round(SITE.rating)) + "☆".repeat(5 - Math.round(SITE.rating)) : "";
+$$(".stars").forEach(e => e.textContent = starStr);
+$("#proof").innerHTML = (hasRating ? '<span><b>' + esc(rStr) + '</b><span class="stars" aria-hidden="true">' + starStr + '</span> on ' + esc(src) + '</span><span><b>' + esc(cStr) + '</b>' + esc(src) + ' reviews</span>' : '') + (SITE.since ? '<span><b>Since ' + esc(SITE.since) + '</b>in ' + esc(SITE.city) + '</span>' : '');
+if (!$("#proof").innerHTML) $("#proof").remove();
+if (hasRating) $("#badge").innerHTML = '<b>' + esc(rStr) + ' ★</b>' + esc(cStr) + ' ' + esc(src) + ' reviews'; else $("#badge").remove();
+const chair = '<svg viewBox="0 0 400 500" role="img" aria-label="Barber chair illustration" preserveAspectRatio="xMidYMid slice"><rect width="400" height="500" style="fill:var(--g2)"/><g fill="none" style="stroke:var(--brass)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M140 150h120l-10 120H150z"/><path d="M130 270h140l-12 50H142z"/><path d="M110 250h40M250 250h40"/><path d="M200 320v70"/><ellipse cx="200" cy="400" rx="70" ry="14"/></g></svg>';
+$("#heroFrame").innerHTML = SITE.heroPhoto ? '<img alt="Inside ' + esc(SITE.name) + '" src="' + esc(SITE.heroPhoto) + '" fetchpriority="high">' : chair;
+$("#heroAddr").textContent = SITE.address + " · Directions →"; $("#heroAddr").href = dir;
+/* serviços: cada linha leva à agenda e tem a sua foto (do serviço, ou da categoria).
+   Fotos em assets/examples/ são ilustrativas: aparecem com a etiqueta "Example". */
+const SP = SITE.servicePhotos || {};
+const isEx = u => /(^|\/)examples\//.test(u || "");
+const capOf = u => { const p = (SITE.photos || []).find(x => x[0] === u); return p ? p[1] : ""; };
+const capFor = (u, n) => isEx(u) ? n + " · example photo" : n + " · from our chair" + (capOf(u) ? " (" + capOf(u) + ")" : "");
+/* abas por categoria: a lista fica curta e cada preço continua a um toque */
+const cats = [...new Set(SITE.services.map(s => s[0]))];
+$("#tabs").innerHTML = cats.length > 1 ? cats.map((c, i) => '<button type="button" role="tab" id="tab' + i + '" aria-controls="grp' + i + '" aria-selected="' + (i === 0) + '">' + esc(c) + '</button>').join("") : "";
+$("#menu").innerHTML = cats.map((c, i) => '<div class="grp" role="' + (cats.length > 1 ? 'tabpanel' : 'group') + '" id="grp' + i + '" aria-labelledby="tab' + i + '"' + (i ? ' hidden' : '') + '><h3 class="cat">' + esc(c) + '</h3>' + SITE.services.map((s, i) => [s, i]).filter(([s]) => s[0] === c).map(([[, n, d, p, m, pop], si]) => {
+  const ph = SP[n] || SP[c] || "";
+  return '<a class="row' + (ph ? ' hasph' : '') + '" href="' + esc(SITE.bookingUrl) + '" data-svc="' + si + '" data-ph="' + esc(ph) + '" data-n="' + esc(n) + '">' +
+    (ph ? '<span class="th"><img loading="lazy" alt="" src="' + esc(ph) + '">' + (isEx(ph) ? '<em>Example</em>' : '') + '</span>' : '') +
+    '<h4>' + esc(n) + (pop ? '<span class="pop">Popular</span>' : '') + '</h4><span class="pr">' + esc(p) + '<i aria-hidden="true">→</i></span><p>' + esc(d) + '</p><span class="min">' + (Number.isFinite(m) ? esc(m) + ' min' : '') + '</span></a>';
+}).join("") + '</div>').join("");
+const rowsPh = $$(".row").filter(r => r.dataset.ph);
+const pics = [...new Set(rowsPh.map(r => r.dataset.ph))];
+if (!pics.length) { $("#svcPic").remove(); $(".svc").style.gridTemplateColumns = "1fr"; }
+else {
+  $("#pic").insertAdjacentHTML("beforeend", pics.map(u => '<img alt="" loading="lazy" src="' + esc(u) + '" data-u="' + esc(u) + '">').join(""));
+  let cur = "";
+  const show = r => { const u = r.dataset.ph, k = u + r.dataset.n; if (k === cur) return; cur = k; $$("#pic img").forEach(i => i.classList.toggle("on", i.dataset.u === u)); $("#picTag").hidden = !isEx(u); $("#picCap").textContent = capFor(u, r.dataset.n); };
+  show(rowsPh[0]);
+  rowsPh.forEach(r => {
+    r.addEventListener("pointerenter", e => { if (e.pointerType !== "mouse") return; $$(".row.on").forEach(x => x.classList.remove("on")); r.classList.add("on"); show(r); });
+    r.addEventListener("focus", () => show(r));
+  });
+  $("#menu").addEventListener("pointerleave", () => $$(".row.on").forEach(x => x.classList.remove("on")));
+  const tabs = $$("#tabs button");
+  const pick = i => { tabs.forEach((b, k) => { b.setAttribute("aria-selected", k === i); b.tabIndex = k === i ? 0 : -1; $("#grp" + k).hidden = k !== i; });
+    const first = $("#grp" + i + " .row.hasph"); if (first) show(first); };
+  tabs.forEach((b, i) => { b.tabIndex = i ? -1 : 0; b.addEventListener("click", () => pick(i));
+    b.addEventListener("keydown", e => { const d = e.key === "ArrowRight" ? 1 : e.key === "ArrowLeft" ? -1 : 0; if (!d) return; const j = (i + d + tabs.length) % tabs.length; pick(j); tabs[j].focus(); }); });
+  /* sem mouse em cima, a foto acompanha o serviço que está no meio da tela */
+  let tick = 0;
+  const follow = () => { tick = 0; if (document.querySelector(".row.on")) return; const mid = innerHeight * 0.45; let best = null, bd = 1e9;
+    for (const r of rowsPh) { if (!r.offsetParent) continue; const b = r.getBoundingClientRect(), d = Math.abs(b.top + b.height / 2 - mid); if (d < bd) { bd = d; best = r; } }
+    if (best) show(best); };
+  addEventListener("scroll", () => { if (!tick) tick = requestAnimationFrame(follow); }, { passive: true });
+}
+if (!SITE.barbers || !SITE.barbers.length) { $("#barbers").remove(); $$('nav a[href="#barbers"]').forEach(a => a.remove()); }
+else $("#team").innerHTML = SITE.barbers.map(([n, s, ph, ig, bk], bi) => '<article class="bar"><div class="ph">' + (ph ? '<img loading="lazy" alt="' + esc(n) + '" src="' + esc(ph) + '">' : esc(n.trim()[0] || "")) + '</div><div class="t"><h3>' + esc(n) + '</h3><p>' + esc(s) + '</p><a href="' + esc(bk || SITE.bookingUrl) + '" data-barber="' + bi + '">Book with ' + esc(n.split(" ")[0]) + ' →</a>' + (ig ? ' · <a href="' + esc(ig) + '">Instagram</a>' : '') + '</div></article>').join("");
+if (!SITE.photos || !SITE.photos.length) { $("#work").remove(); $('nav a[href="#work"]').forEach(a => a.remove()); }
+else $("#gal").classList.add("n" + Math.min(SITE.photos.length, 6)), $("#gal").innerHTML = SITE.photos.map(([u, cap]) => '<figure>' + (u ? '<img loading="lazy" alt="' + esc(cap) + '" src="' + esc(u) + '">' : '<div class="empty">Shop photo</div>') + '<figcaption>' + esc(cap) + '</figcaption></figure>').join("");
+const ig = $("#igBtn"); if (ig) { if (SITE.instagram) ig.href = SITE.instagram; else ig.remove(); }
+const Q = $("#quotes");
+if (!hasRating) { $("#reviews").remove(); $$('nav a[href="#reviews"]').forEach(a => a.remove()); }
+else {
+$("#rNum").textContent = rStr;
+const asOf = /^\d{4}-\d{2}/.test(SITE.ratingCheckedAt || "") ? ", as of " + new Date(SITE.ratingCheckedAt.slice(0, 7) + "-15T12:00:00Z").toLocaleDateString("en-US", { month: "short", year: "numeric", timeZone: "UTC" }) : "";
+$("#rText").textContent = "Rated " + rStr + " out of 5 from " + cStr + " reviews on " + src + asOf + ".";
+/* avaliações reais, copiadas como estão na fonte: [texto, primeiro nome, data, serviço e barbeiro] */
+if (SITE.reviews && SITE.reviews.length) Q.innerHTML = SITE.reviews.map(([q, w, dt, what]) => '<figure class="q"><blockquote>“' + esc(q) + '”</blockquote><figcaption><b>' + esc(w) + '</b>' + (what ? ' · ' + esc(what) : '') + '<br>' + (dt ? esc(dt) + ' · ' : '') + 'Verified ' + esc(src) + ' review</figcaption></figure>').join("");
+else Q.innerHTML = '<div class="q"><p>' + esc(cStr) + ' people have reviewed ' + esc(SITE.name) + ' on ' + esc(src) + '.</p><span>See what they say about their cuts, the barbers and the shop.</span></div>';
+}
+const days = [["sun","Sunday"],["mon","Monday"],["tue","Tuesday"],["wed","Wednesday"],["thu","Thursday"],["fri","Friday"],["sat","Saturday"]];
+const fmt = t => { let [h, m] = t.split(":").map(Number); const ap = h >= 12 ? "PM" : "AM"; h = h % 12 || 12; return h + (m ? ":" + String(m).padStart(2, "0") : "") + " " + ap; };
+let now; try { const p = Object.fromEntries(new Intl.DateTimeFormat("en-US", { timeZone: SITE.timezone, weekday: "short", hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).formatToParts(new Date()).map(x => [x.type, x.value])); now = { d: ["Sun","Mon","Tue","Wed","Thu","Fri","Sat"].indexOf(p.weekday), m: +p.hour * 60 + +p.minute }; } catch (e) { const d = new Date(); now = { d: d.getDay(), m: d.getHours() * 60 + d.getMinutes() }; }
+const order = [1,2,3,4,5,6,0];
+$("#hours").innerHTML = order.map(i => { const [k, n] = days[i], h = SITE.hours[k]; return '<div class="' + (i === now.d ? "today" : "") + '"><span>' + n + (i === now.d ? " (today)" : "") + '</span><span>' + (h ? fmt(h[0]) + " – " + fmt(h[1]) : "Closed") + '</span></div>'; }).join("");
+const mins = t => { const [h, m] = t.split(":").map(Number); return h * 60 + m; };
+const today = SITE.hours[days[now.d][0]];
+let st, open = false;
+if (today && now.m >= mins(today[0]) && now.m < mins(today[1])) { open = true; st = "Open now · until " + fmt(today[1]); }
+else { for (let k = 0; k < 8; k++) { const i = (now.d + k) % 7, h = SITE.hours[days[i][0]]; if (!h) continue; if (k === 0 && now.m >= mins(h[0])) continue; st = "Closed · opens " + (k === 0 ? "today" : k === 1 ? "tomorrow" : days[i][1]) + " at " + fmt(h[0]); break; } }
+$("#status").textContent = st || "See hours below"; if (!open) $("#dot").classList.add("off");
+$("#finalTxt").textContent = "Book online in under a minute, or call " + SITE.phone + ".";
+if (SITE.giftCardsUrl) $("#gift").href = SITE.giftCardsUrl; else $("#gift").remove();
+$("#faqs").innerHTML = (SITE.faqs || []).map(([q, a]) => '<details><summary>' + esc(q) + '</summary><p>' + esc(a) + '</p></details>').join("");
+$("#social").innerHTML = [SITE.instagram && '<a href="' + esc(SITE.instagram) + '">Instagram</a>', SITE.facebook && '<a href="' + esc(SITE.facebook) + '">Facebook</a>'].filter(Boolean).join(" · ");
+$("#year").textContent = "© " + new Date().getFullYear() + " " + SITE.name;
+const dn = {mon:"Monday",tue:"Tuesday",wed:"Wednesday",thu:"Thursday",fri:"Friday",sat:"Saturday",sun:"Sunday"};
+const ld = { "@context": "https://schema.org", "@type": "BarberShop", name: SITE.name, telephone: SITE.phone, address: SITE.address, url: location.href.split("#")[0],
+  openingHoursSpecification: Object.entries(SITE.hours).filter(([, h]) => h).map(([k, h]) => ({ "@type": "OpeningHoursSpecification", dayOfWeek: dn[k], opens: h[0], closes: h[1] })), sameAs: [SITE.instagram, SITE.facebook].filter(Boolean) };
+const s = document.createElement("script"); s.type = "application/ld+json"; s.textContent = JSON.stringify(ld); document.head.appendChild(s);
+/* ===== Agendador de demonstração =====
+   Fluxo de mercado (serviço, barbeiro, dia e hora, dados, revisão, confirmação) dentro do próprio site.
+   Tudo em memória: sem fetch, sem form, sem armazenamento. Horários livres são fictícios e marcados "Sample availability".
+   Os botões de agendar continuam com o link real (Booksy) no href: se o script falhar, o link funciona. */
+const bk = $("#bk"), bkBody = $("#bkBody"), bkGo = $("#bkGo");
+const SV = SITE.services.map((s, i) => ({ i, c: s[0], n: s[1], d: s[2], p: s[3], m: Number.isFinite(s[4]) ? s[4] : null, pop: !!s[5] }));
+const BR = (SITE.barbers || []).map(([n, r, ph], i) => ({ i, n, r, ph, f: String(n).split(" ")[0] }));
+const STEPS = ["svc"].concat(BR.length ? ["bar"] : [], ["time", "info", "rev"]);
+const STEP_NAME = { svc: "Service", bar: "Barber", time: "Day & time", info: "Your details", rev: "Review", done: "Done" };
+/* caminho real (Booksy, Square, Vagaro...) continua a um toque, discreto: na seção Visit, no rodapé e no fim da demo */
+const isTelBook = /^tel:/.test(SITE.bookingUrl);
+const realName = isTelBook ? "" : (String(SITE.bookingUrl).match(/booksy|square|vagaro|fresha|schedulicity|styleseat|setmore|calendly/i) || [""])[0].replace(/^./, c => c.toUpperCase()).replace("Styleseat", "StyleSeat");
+const realLink = isTelBook ? '<a href="' + esc(tel) + '">call ' + esc(SITE.phone) + ' →</a>' : '<a href="' + esc(SITE.bookingUrl) + '">use ' + (realName || "our booking page") + ' →</a>';
+if (!isTelBook) { $("#altBook").innerHTML = (realName ? "Prefer " + esc(realName) + "? " : "Prefer our booking page? ") + '<a href="' + esc(SITE.bookingUrl) + '">Book there →</a>'; $("#social").insertAdjacentHTML("beforeend", ($("#social").innerHTML ? " · " : "") + '<a href="' + esc(SITE.bookingUrl) + '">' + esc(realName || "Book online") + '</a>'); }
+else $("#altBook").remove();
+$("#bkTitle").textContent = "Book at " + SITE.name;
+/* data de hoje no fuso da barbearia (quem abre do Brasil vê o dia certo da loja) */
+let T0; try { const p = Object.fromEntries(new Intl.DateTimeFormat("en-US", { timeZone: SITE.timezone, year: "numeric", month: "numeric", day: "numeric" }).formatToParts(new Date()).map(x => [x.type, x.value])); T0 = [+p.year, +p.month - 1, +p.day]; } catch (e) { const d = new Date(); T0 = [d.getFullYear(), d.getMonth(), d.getDate()]; }
+const D14 = Array.from({ length: 14 }, (_, i) => { const dt = new Date(Date.UTC(T0[0], T0[1], T0[2] + i)); return { i, dt, h: SITE.hours[days[dt.getUTCDay()][0]], iso: dt.toISOString().slice(0, 10) }; });
+const dF = (dt, o) => dt.toLocaleDateString("en-US", Object.assign({ timeZone: "UTC" }, o));
+const tF = m => { const h = Math.floor(m / 60), ap = h >= 12 ? "PM" : "AM"; return (h % 12 || 12) + ":" + String(m % 60).padStart(2, "0") + " " + ap; };
+const hash = s => { let h = 2166136261; for (const c of s) { h ^= c.charCodeAt(0); h = Math.imul(h, 16777619); } h ^= h >>> 16; h = Math.imul(h, 2246822507); h ^= h >>> 13; h = Math.imul(h, 3266489909); h ^= h >>> 16; return (h >>> 0) % 100; };
+const freeAt = (iso, b, t) => hash(iso + "|" + b + "|" + t) >= 45;
+const durOf = s => (s && s.m) || 30;
+/* horários fictícios: a cada 30 min, do abrir até fechar menos a duração; padrão fixo por dia e barbeiro */
+function slotsFor(day, b, dur) {
+  if (!day.h) return [];
+  const o = mins(day.h[0]), c = mins(day.h[1]), out = [];
+  for (let t = o; t + dur <= c; t += 30) {
+    if (day.i === 0 && t < now.m + 30) continue;
+    out.push({ t, free: b >= 0 ? freeAt(day.iso, b, t) : BR.length ? BR.some(x => freeAt(day.iso, x.i, t)) : freeAt(day.iso, -1, t) });
+  }
+  if (out.length && !out.some(x => x.free)) out.forEach((x, k) => x.free = k % 3 === 1);
+  return out.filter(x => x.free).map(x => x.t);
+}
+let S = null, bkFrom = null, fromPop = false;
+const svc = () => SV[S.svc], bar = () => (S.b >= 0 ? BR[S.b] : null);
+const barName = () => (S.b === null ? "" : bar() ? bar().n : "Any available barber");
+const whenStr = (long) => S.day === null || S.slot === null ? "" : dF(D14[S.day].dt, long ? { weekday: "long", month: "long", day: "numeric" } : { weekday: "short", month: "short", day: "numeric" }) + (long ? " at " : ", ") + tF(S.slot);
+const slotOk = () => S.day !== null && S.slot !== null && slotsFor(D14[S.day], S.b === null ? -1 : S.b, durOf(svc())).includes(S.slot);
+const ICON_ANY = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 19c.6-3.2 3-5 6-5s5.4 1.8 6 5"/><circle cx="17" cy="9" r="2.4"/><path d="M16.5 14c2.4.2 4 1.7 4.5 4.5"/></svg>';
+const ICON_OK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+
+function render() {
+  const st = S.step, i = STEPS.indexOf(st), s = S.svc === null ? null : svc();
+  let h = "";
+  if (st === "svc") {
+    h = '<h2 tabindex="-1">Pick a service</h2><p class="bk-sub">Prices and times from the shop’s menu.</p>' +
+      [...new Set(SV.map(x => x.c))].map(c => '<h3 class="bk-cat">' + esc(c) + '</h3>' + SV.filter(x => x.c === c).map(x =>
+        '<button type="button" class="bk-opt' + (x.i === S.svc ? " sel" : "") + '" data-pick-svc="' + x.i + '" aria-pressed="' + (x.i === S.svc) + '"><b>' + esc(x.n) + (x.pop ? '<span class="pop">Popular</span>' : '') + '</b><small>' + (x.m ? x.m + " min" : "Time varies") + '</small><span class="p">' + esc(x.p) + '</span></button>').join("")).join("");
+  } else if (st === "bar") {
+    const opt = (k, av, n, r) => '<button type="button" class="bk-opt' + (k === S.b ? " sel" : "") + '" data-pick-bar="' + k + '" aria-pressed="' + (k === S.b) + '"><span class="bk-av">' + av + '</span><b>' + esc(n) + '</b><small>' + esc(r) + '</small></button>';
+    h = '<h2 tabindex="-1">Choose your barber</h2><p class="bk-sub">Pick a favorite, or take the first open chair.</p><div class="bk-bars">' +
+      opt(-1, ICON_ANY, "Any available barber", "Most open times") +
+      BR.map(x => opt(x.i, x.ph ? '<img alt="" src="' + esc(x.ph) + '">' : esc(x.n.trim()[0] || ""), x.n, x.r)).join("") + '</div>';
+  } else if (st === "time") {
+    const dur = durOf(s), b = S.b === null ? -1 : S.b;
+    const list = D14.map(d => slotsFor(d, b, dur));
+    const firstDay = list.findIndex(l => l.length);
+    if (S.day === null || !list[S.day].length) { S.day = firstDay < 0 ? null : firstDay; S.slot = null; }
+    if (S.day !== null && S.slot !== null && !list[S.day].includes(S.slot)) S.slot = null;
+    h = '<h2 tabindex="-1">Pick a day and time</h2><p class="bk-sub">' + esc(s ? s.n + (s.m ? " · " + s.m + " min" : "") : "") + (bar() ? " with " + esc(bar().f) : "") + '</p><span class="bk-tag">Sample availability</span>' +
+      (firstDay >= 0 ? '<button type="button" class="bk-next" id="bkFirst"><span><span>Next available</span><b>' + esc(dF(D14[firstDay].dt, { weekday: "short", month: "short", day: "numeric" })) + ' · ' + tF(list[firstDay][0]) + '</b></span><i>Take it</i></button>' : '') +
+      '<fieldset class="bk-days"><legend>Day</legend>' + D14.map((d, k) => {
+        const off = !list[k].length, lab = dF(d.dt, { weekday: "long", month: "long", day: "numeric" }) + (off ? (d.h ? (k === 0 ? ", no times left today" : ", no times left") : ", closed") : "");
+        return '<label class="bk-r"><input type="radio" name="bkday" value="' + k + '"' + (off ? " disabled" : "") + (k === S.day ? " checked" : "") + ' aria-label="' + esc(lab) + '"><span aria-hidden="true">' + (k === 0 ? "Today" : esc(dF(d.dt, { weekday: "short" }))) + '<b>' + d.dt.getUTCDate() + '</b><small>' + (off ? (d.h ? "No times left" : "Closed") : esc(dF(d.dt, { month: "short" }))) + '</small></span></label>';
+      }).join("") + '</fieldset><div id="bkSlots"></div>';
+  } else if (st === "info") {
+    h = '<h2 tabindex="-1">Your details</h2><p class="bk-sub">So the shop knows who’s coming.</p><p class="bk-note">It’s a demo, so you can leave these blank. Nothing you type leaves this page.</p>' +
+      '<div class="bk-f"><label for="bkName">First name</label><input id="bkName" autocomplete="given-name" placeholder="e.g. Mike" value="' + esc(S.name) + '"><p class="hint"></p>' +
+      '<label for="bkPhone">Mobile number</label><input id="bkPhone" type="tel" inputmode="tel" autocomplete="tel-national" placeholder="(614) 555-0123" aria-describedby="bkPhoneHint" value="' + esc(S.phone) + '"><p class="hint" id="bkPhoneHint">US number, like (614) 555-0123.</p>' +
+      '<label for="bkMsg">Note for your barber <small>(optional)</small></label><textarea id="bkMsg" placeholder="e.g. Same cut as last time, a little shorter on top">' + esc(S.note) + '</textarea></div>';
+  } else if (st === "rev") {
+    const row = (dt, dd, edit, extra) => '<div class="' + (extra || '') + (edit ? ' ed' : '') + '"><dt>' + dt + '</dt><dd>' + dd + (edit ? '<button type="button" data-edit="' + edit + '" aria-label="Edit ' + dt.toLowerCase() + '">Edit</button>' : '') + '</dd></div>';
+    h = '<h2 tabindex="-1">Review and confirm</h2><p class="bk-sub">Check the details before you confirm.</p><dl class="bk-rev">' +
+      row("Service", esc(s.n), "svc") + (BR.length ? row("Barber", esc(barName()), "bar") : '') + row("Date and time", esc(whenStr(true)), "time") +
+      (s.m ? row("Duration", s.m + " min", "") : '') + row("Name", esc(S.name || "Not given") + (S.phone ? " · " + esc(S.phone) : ""), "info") +
+      row("Price", esc(s.p) + '<small>Pay at the shop</small>', "", "tot") + '</dl>';
+  } else if (st === "done") {
+    h = '<div class="bk-ok">' + ICON_OK + '</div><h2 tabindex="-1">That’s how booking would work.</h2>' +
+      '<div class="bk-warn" role="note"><b>This was a demo. No appointment was booked.</b>Nothing was sent to ' + esc(SITE.name) + '.</div>' +
+      '<dl class="bk-rev"><div><dt>Service</dt><dd>' + esc(s.n) + ' · ' + esc(s.p) + '</dd></div>' + (BR.length ? '<div><dt>Barber</dt><dd>' + esc(barName()) + '</dd></div>' : '') +
+      '<div><dt>When</dt><dd>' + esc(whenStr(true)) + '</dd></div><div><dt>Where</dt><dd>' + esc(SITE.address) + '</dd></div></dl>' +
+      '<div class="bk-acts"><a class="btn red" id="bkIcs" download="' + esc(SITE.name.replace(/[^a-z0-9]+/gi, "-").toLowerCase()) + '-demo.ics">Add to calendar</a><a class="btn ghost" href="' + esc(dir) + '">Directions</a></div>' +
+      '<span class="bk-tag">Example of what the real system does</span><p style="margin:0 0 6px;font-weight:600">You’d get a text reminder before your visit.</p>' +
+      '<div class="bk-sms"><p>' + esc(SITE.name) + ': reminder, your ' + esc(s.n.toLowerCase()) + (bar() ? " with " + esc(bar().f) : "") + ' is ' + (S.day === 0 ? "today" : S.day === 1 ? "tomorrow" : "on " + esc(dF(D14[S.day].dt, { weekday: "short", month: "short", day: "numeric" }))) + ' at ' + tF(S.slot) + '. ' + esc(SITE.address.split(",")[0]) + '.</p><small>Sample text message</small></div>' +
+      '<p class="bk-real">To book for real today, ' + realLink + '</p>';
+  }
+  bkBody.innerHTML = '<div class="bk-step">' + h + '</div>';
+  bkBody.scrollTop = 0;
+  if (st === "time") { renderSlots(); bindTime(); }
+  if (st === "info") bindInfo();
+  if (st === "done") $("#bkIcs").href = "data:text/calendar;charset=utf-8," + encodeURIComponent(ics());
+  /* topo, progresso, resumo e botão */
+  const n = STEPS.length, pos = st === "done" ? n : i + 1;
+  $("#bkCount").textContent = st === "done" ? "Demo complete" : "Step " + pos + " of " + n + " · " + STEP_NAME[st];
+  $("#bkProg").style.width = (pos / n * 100) + "%";
+  $("#bkBack").classList.toggle("off", i <= 0);
+  $("#bkBack").tabIndex = i <= 0 ? -1 : 0;
+  updateFoot();
+}
+function renderSlots() {
+  const box = $("#bkSlots"); if (!box) return;
+  if (S.day === null) { box.innerHTML = '<p class="bk-none">No open times in the next two weeks. Please call the shop.</p>'; return; }
+  const l = slotsFor(D14[S.day], S.b === null ? -1 : S.b, durOf(svc()));
+  box.innerHTML = '<fieldset class="bk-slots"><legend>Time on ' + esc(dF(D14[S.day].dt, { weekday: "long", month: "long", day: "numeric" })) + '</legend>' +
+    l.map((t, k) => '<label class="bk-r"><input type="radio" name="bkslot" value="' + t + '"' + (t === S.slot ? " checked" : "") + '><span>' + tF(t) + '</span></label>').join("") + '</fieldset>';
+}
+function bindTime() {
+  /* setas mudam a seleção (padrão do rádio) e não avançam de passo; quem avança é o Continue */
+  const f = $("#bkFirst");
+  if (f) f.onclick = () => { const k = D14.findIndex(d => slotsFor(d, S.b === null ? -1 : S.b, durOf(svc())).length); S.day = k; S.slot = slotsFor(D14[k], S.b === null ? -1 : S.b, durOf(svc()))[0];
+    bkBody.querySelector('input[name=bkday][value="' + k + '"]').checked = true; renderSlots(); updateFoot(); bkGo.focus(); };
+}
+function bindInfo() {
+  const ph = $("#bkPhone");
+  ph.addEventListener("input", () => { const d = ph.value.replace(/\D/g, "").replace(/^1(?=\d{10})/, "").slice(0, 10); if (!d) return;
+    ph.value = d.length < 4 ? "(" + d : d.length < 7 ? "(" + d.slice(0, 3) + ") " + d.slice(3) : "(" + d.slice(0, 3) + ") " + d.slice(3, 6) + "-" + d.slice(6); });
+  bkBody.querySelectorAll("input").forEach(el => el.addEventListener("keydown", e => { if (e.key === "Enter") { e.preventDefault(); primary(); } }));
+}
+function saveInfo() { if (S.step !== "info") return; S.name = $("#bkName").value.trim(); S.phone = $("#bkPhone").value.trim(); S.note = $("#bkMsg").value.trim(); }
+function updateFoot() {
+  const s = S.svc === null ? null : svc();
+  $("#bkSum").innerHTML = s ? '<b>' + esc(s.n) + ' · ' + esc(s.p) + (s.m ? ' · ' + s.m + ' min' : '') + '</b><span>' + esc([barName() && (bar() ? "with " + bar().f : barName()), whenStr()].filter(Boolean).join(" · ") || "Pick your barber and time next") + '</span>' : (bar() ? '<b>With ' + esc(bar().f) + '</b><span>Choose a service to start</span>' : '<b>Nothing picked yet</b><span>Choose a service to start</span>');
+  const st = S.step;
+  bkGo.textContent = st === "rev" ? "Confirm demo booking" : st === "done" ? "Done" : st === "info" ? "Review booking" : "Continue";
+  bkGo.disabled = (st === "svc" && S.svc === null) || (st === "bar" && S.b === null) || (st === "time" && S.slot === null);
+}
+function go(st) {
+  S.step = st; render();
+  const h2 = bkBody.querySelector("h2"); if (h2) h2.focus({ preventScroll: true });
+  $("#bkLive").textContent = st === "done" ? "Demo complete. This was a demo. No appointment was booked." : $("#bkCount").textContent + ". " + (h2 ? h2.textContent : "");
+}
+/* próximo passo: pula o barbeiro já escolhido; depois de "Edit" na revisão, volta direto para a revisão */
+function advance() {
+  saveInfo();
+  if (S.ret) { if (S.step !== "time" && !slotOk()) { S.slot = null; return go("time"); } S.ret = false; return go("rev"); }
+  let k = STEPS.indexOf(S.step) + 1;
+  if (STEPS[k] === "bar" && S.b !== null) k++;
+  go(STEPS[k]);
+}
+function primary() {
+  if (bkGo.disabled) return;
+  if (S.step === "rev") return go("done");
+  if (S.step === "done") return bk.close();
+  advance();
+}
+function ics() {
+  const s = svc(), [y, mo, d] = D14[S.day].iso.split("-").map(Number), want = Date.UTC(y, mo - 1, d, Math.floor(S.slot / 60), S.slot % 60);
+  let g = want;
+  try { for (let k = 0; k < 2; k++) { const p = Object.fromEntries(new Intl.DateTimeFormat("en-US", { timeZone: SITE.timezone, year: "numeric", month: "numeric", day: "numeric", hour: "numeric", minute: "numeric", hourCycle: "h23" }).formatToParts(new Date(g)).map(x => [x.type, x.value]));
+    g += want - Date.UTC(+p.year, +p.month - 1, +p.day, +p.hour % 24, +p.minute); } } catch (e) {}
+  const z = t => new Date(t).toISOString().replace(/[-:]/g, "").slice(0, 15) + "Z", q = v => String(v).replace(/([\\;,])/g, "\\$1").replace(/\n/g, "\\n");
+  return ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//website preview//demo booking//EN", "BEGIN:VEVENT", "UID:demo-" + want + "@preview", "DTSTAMP:" + z(Date.now()),
+    "DTSTART:" + z(g), "DTEND:" + z(g + durOf(s) * 60000), "SUMMARY:" + q("DEMO (not booked): " + s.n + " at " + SITE.name),
+    "LOCATION:" + q(SITE.address), "DESCRIPTION:" + q("This came from a website demo. No appointment was booked. To book for real: " + (SITE.bookingUrl || SITE.phone)),
+    "END:VEVENT", "END:VCALENDAR"].join("\r\n");
+}
+function openBk(o, from) {
+  S = { svc: null, b: BR.length ? null : -1, day: null, slot: null, name: "", phone: "", note: "", ret: false, step: "svc" };
+  if (o.svc != null && SV[+o.svc]) S.svc = +o.svc;
+  if (o.barber != null && BR[+o.barber]) S.b = +o.barber;
+  bkFrom = from || null;
+  if (!bk.open) { bk.showModal(); document.documentElement.classList.add("bk-open"); if (window.__lenis) window.__lenis.stop();
+    try { if (!(history.state && history.state.bk)) history.pushState({ bk: 1 }, ""); } catch (e) {} }
+  go(S.svc === null ? "svc" : S.b === null ? "bar" : "time");
+}
+bkBody.addEventListener("click", e => {
+  const t = e.target.closest("[data-pick-svc],[data-pick-bar],[data-edit]"); if (!t) return;
+  if (t.dataset.pickSvc != null) { S.svc = +t.dataset.pickSvc; advance(); }
+  else if (t.dataset.pickBar != null) { S.b = +t.dataset.pickBar; advance(); }
+  else { S.ret = true; go(t.dataset.edit); }
+});
+bkBody.addEventListener("change", e => {
+  if (e.target.name === "bkday") { S.day = +e.target.value; S.slot = null; renderSlots(); }
+  if (e.target.name === "bkslot") S.slot = +e.target.value;
+  updateFoot();
+});
+bkGo.onclick = primary;
+$("#bkBack").onclick = () => { saveInfo(); const k = STEPS.indexOf(S.step); if (k > 0) { S.ret = false; go(STEPS[k - 1]); } };
+$("#bkClose").onclick = () => bk.close();
+bk.addEventListener("click", e => { if (e.target === bk) bk.close(); }); /* clique fora do painel (computador) */
+bk.addEventListener("close", () => {
+  document.documentElement.classList.remove("bk-open"); if (window.__lenis) window.__lenis.start();
+  if (!fromPop && history.state && history.state.bk) history.back();
+  fromPop = false;
+  if (bkFrom && bkFrom.isConnected) bkFrom.focus({ preventScroll: true });
+});
+/* botão voltar do celular fecha o agendador em vez de sair da página */
+addEventListener("popstate", () => { if (bk.open) { fromPop = true; bk.close(); } });
+/* qualquer botão de agendar, linha de serviço ou "Book with" abre o agendador já com a escolha feita */
+document.addEventListener("click", e => {
+  if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+  const t = e.target.closest("[data-book],[data-svc],[data-barber]"); if (!t || bk.contains(t)) return;
+  e.preventDefault();
+  openBk({ svc: t.dataset.svc, barber: t.dataset.barber }, t);
+});
+$$("[data-book],[data-svc],[data-barber]").forEach(e => e.setAttribute("aria-haspopup", "dialog"));
+if (location.hash === "#book") openBk({});
+}
+</script>
+<script>
+/* Movimento. Só liga se as bibliotecas carregaram e a pessoa não pediu menos movimento no aparelho.
+   Nada começa escondido: tudo já está visível antes daqui, as animações só deslocam (sem transparência). */
+/* As bibliotecas só são baixadas depois que a página terminou de abrir, para não atrasar a primeira tela. */
+const loadJs = src => new Promise((ok, no) => { const s = document.createElement("script"); s.src = src; s.onload = ok; s.onerror = no; document.head.appendChild(s); });
+const startMotion = () => {
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  loadJs("vendor/gsap.min.js").then(() => Promise.all([loadJs("vendor/ScrollTrigger.min.js"), loadJs("vendor/lenis.min.js")])).then(motion, () => {});
+};
+if (document.readyState === "complete") startMotion(); else addEventListener("load", startMotion);
+function motion() {
+  const $$ = s => [...document.querySelectorAll(s)];
+  if (!window.gsap || !window.ScrollTrigger || !window.Lenis) return;
+  gsap.registerPlugin(ScrollTrigger);
+
+  /* rolagem suave só com roda do mouse e trackpad; no celular o toque continua nativo */
+  const lenis = new Lenis({ lerp: 0.1, anchors: true }) /* a folga do topo fixo vem do scroll-padding-top do CSS */;
+  window.__lenis = lenis; /* o agendador para a rolagem suave enquanto está aberto */
+  if (document.documentElement.classList.contains("bk-open")) lenis.stop();
+  lenis.on("scroll", ScrollTrigger.update);
+  gsap.ticker.add(t => lenis.raf(t * 1000));
+  gsap.ticker.lagSmoothing(0);
+
+  /* abertura: a foto anda mais devagar que o letreiro (parallax leve) */
+  const hero = document.querySelector(".hero");
+  const st = { trigger: hero, start: "top top", end: "bottom top", scrub: true };
+  gsap.to("#heroFrame img", { yPercent: 7, ease: "none", scrollTrigger: st });
+  gsap.to("#headline", { y: -70, ease: "none", scrollTrigger: st });
+  gsap.to("#stage", { y: -24, ease: "none", scrollTrigger: st });
+
+  /* entradas calmas: sobem 40px quando chegam perto da tela, uma vez */
+  const items = $$("section h2, .intro, .row, .cat, .bar, .gal figure, .box, details, .q, .big, .final p, .final .btn")
+    .filter(e => e.getBoundingClientRect().top > innerHeight);
+  gsap.set(items, { y: 40 });
+  ScrollTrigger.batch(items, { start: "top 92%", once: true, onEnter: b => gsap.to(b, { y: 0, duration: 1.1, ease: "power3.out", stagger: 0.07, overwrite: true }) });
+
+  /* fechamento: o letreiro final cresce de leve enquanto entra */
+  gsap.from(".final h2", { scale: 0.92, transformOrigin: "left bottom", ease: "none", scrollTrigger: { trigger: ".final", start: "top bottom", end: "top 35%", scrub: true } });
+
+  /* tesoura do botão do celular: fecha uma vez quando a página abre */
+  const sn = document.querySelector("#mbook .snip");
+  if (sn) setTimeout(() => { sn.classList.add("go"); setTimeout(() => sn.classList.remove("go"), 450); }, 600);
+}
+</script>
+</body>
+</html>
